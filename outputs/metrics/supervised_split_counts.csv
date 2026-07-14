@@ -1,0 +1,13 @@
+source_dataset,split,label_binary,count
+mentalriskes,dev,0,24
+mentalriskes,dev,1,49
+mentalriskes,test,0,24
+mentalriskes,test,1,49
+mentalriskes,train,0,112
+mentalriskes,train,1,228
+x_peru,dev,0,84
+x_peru,dev,1,66
+x_peru,test,0,83
+x_peru,test,1,67
+x_peru,train,0,400
+x_peru,train,1,300

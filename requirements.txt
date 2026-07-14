@@ -1,0 +1,12 @@
+requests
+python-dotenv
+pandas
+tqdm
+numpy
+scikit-learn
+joblib
+flask
+flask-cors
+transformers
+datasets
+torch

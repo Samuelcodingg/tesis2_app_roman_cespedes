@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: tesis-nlp-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-backend.txt
+    startCommand: gunicorn backend.app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /health

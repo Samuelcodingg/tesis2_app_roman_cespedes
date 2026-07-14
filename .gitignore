@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+data/processed/*.csv
+outputs/logs/*.json
+.env.example
+data/mentalRiskES/
+data/TASS/
+frontend/node_modules
+frontend/package-lock.json
+outputs/models

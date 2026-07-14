@@ -1,0 +1,23 @@
+{
+  "geo_peru": {
+    "base_query": "place_country:PE lang:es -is:retweet -has:links -has:media",
+    "query_ngrams_file": "x_peru_ngrams.json",
+    "ngram_batch_size": 12,
+    "target_ratio": 0.30,
+    "context_signal": "place_country_PE"
+  },
+  "contexto_peruano": {
+    "base_query": "lang:es -is:retweet -has:links -has:media",
+    "query_ngrams_file": "x_peru_ngrams.json",
+    "ngram_batch_size": 12,
+    "target_ratio": 0.35,
+    "context_signal": "peruvian_context_terms"
+  },
+  "jerga_peruana": {
+    "base_query": "lang:es -is:retweet -has:links -has:media",
+    "query_ngrams_file": "x_peru_ngrams.json",
+    "ngram_batch_size": 12,
+    "target_ratio": 0.35,
+    "context_signal": "peruvian_slang"
+  }
+}
